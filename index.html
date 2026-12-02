@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Oshilaru — Frontend Developer</title>
+  <meta name="description" content="David Oshilaru — Computer Science student and frontend developer based in Lagos, Nigeria. React, Next.js, Firebase, and vanilla JavaScript." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#hero" class="nav__logo">David Oshilaru</a>
+
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Frontend Developer · Lagos, Nigeria</p>
+        <h1 class="hero__title">
+          Hi, I'm <span class="hero__name">David Oshilaru</span>.
+        </h1>
+        <p class="hero__lead">
+          Computer Science student at Bells University of Technology. I build
+          responsive, accessible web interfaces with React, Next.js, and modern
+          JavaScript — and I'm currently looking for a six-month SIWES placement
+          starting March 2027.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">A little background</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text">
+            <p>
+              I'm a 400-level Computer Science student with about three years
+              of practical web development experience. I've built and deployed
+              projects across e-commerce, travel, and emergency reporting, and
+              I work primarily on the frontend.
+            </p>
+            <p>
+              I'm interested in software engineering as a craft — not just
+              getting things to work, but understanding why they work. I care
+              about clean structure, readable code, and interfaces that don't
+              waste the user's attention.
+            </p>
+            <p>
+              I'm currently looking for a six-month industrial attachment
+              (March–August 2027) in Lagos, and I'm open to frontend,
+              full-stack, or general software engineering roles.
+            </p>
+          </div>
+
+          <aside class="about__facts">
+            <h3 class="about__facts-title">Quick facts</h3>
+            <ul class="about__facts-list">
+              <li><strong>Based in:</strong> Lagos, Nigeria</li>
+              <li><strong>Studying:</strong> Bells University of Technology</li>
+              <li><strong>Level:</strong> 400 level, Computer Science</li>
+              <li><strong>Looking for:</strong> SIWES, March–August 2027</li>
+              <li><strong>Focus:</strong> Frontend & full-stack</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Skills</p>
+          <h2 class="section__title">Tools I work with</h2>
+        </header>
+
+        <ul class="skills">
+          <li class="skill">HTML</li>
+          <li class="skill">CSS</li>
+          <li class="skill">JavaScript</li>
+          <li class="skill">React</li>
+          <li class="skill">Next.js</li>
+          <li class="skill">Tailwind CSS</li>
+          <li class="skill">Firebase</li>
+          <li class="skill">Git &amp; GitHub</li>
+          <li class="skill">REST APIs</li>
+          <li class="skill">Responsive design</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title">Selected work</h2>
+        </header>
+
+        <div class="projects">
+
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-card__header">
+  <span class="project-card__header-label">Project</span>
+</div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Kings Abdul Ibra</h3>
+              <p class="project-card__desc">
+                A car company website featuring vehicle listings, a
+                service-focused landing page, and a responsive layout
+                built with HTML, CSS, and JavaScript.
+              </p>
+              <ul class="project-card__tech">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://www.kingsabdulibra.com/" target="_blank" rel="noopener" class="link">Live site →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+          <div class="project-card__header">
+  <span class="project-card__header-label">Project</span>
+</div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Djibouti Explorer</h3>
+              <p class="project-card__desc">
+                A travel exploration site built with React and Firebase, styled
+                around a warm teal, terracotta, and ochre palette.
+              </p>
+              <ul class="project-card__tech">
+                <li>React</li>
+                <li>Firebase</li>
+                <li>CSS</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://djiboutiexplorer.com/en" target="_blank" rel="noopener" class="link">Live site →</a>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- Project 3 -->
+          <article class="project-card">
+           <div class="project-card__header">
+  <span class="project-card__header-label">Project</span>
+</div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Nova-store</h3>
+              <p class="project-card__desc">
+                An e-commerce storefront focused on clean product presentation,
+                smooth navigation, and a responsive layout.
+              </p>
+              <ul class="project-card__tech">
+                <li>React</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://nova-storeinc.vercel.app/" target="_blank" rel="noopener" class="link">Live site →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Gallery</p>
+          <h2 class="section__title">Life outside the terminal</h2>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="images/gallery-1.jpg" alt="David with friends, photo 1" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/gallery-2.jpg" alt="David with friends, photo 2" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/gallery-3.jpg" alt="David with friends, photo 3" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/gallery-4.jpg" alt="David with friends, photo 4" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/gallery-5.jpg" alt="David with friends, photo 5" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Let's talk</h2>
+        </header>
+
+        <p class="contact__lead">
+          I'm open to frontend, full-stack, and general software engineering
+          opportunities in Lagos. The fastest way to reach me is by email.
+        </p>
+
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:oshilarusimi@gmail.com" class="link">oshilarusimi@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact__label">GitHub</span>
+            <a href="https://github.com/Oshila" target="_blank" rel="noopener" class="link">github.com/Oshila</a>
+          </li>
+          <li>
+            <span class="contact__label">Portfolio</span>
+            <a href="https://oshilatech.vercel.app" target="_blank" rel="noopener" class="link">oshilatech.vercel.app</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> David Oshilaru. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
